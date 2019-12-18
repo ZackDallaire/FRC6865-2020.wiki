@@ -24,3 +24,10 @@ Once you have finished that then go to the next step once you finish installing 
 3. Install the Required software
 
 > To Install software first Go to Help -- Install New Software
+
+4. Install the following plugins by inputing these links in there
+
+https://download.eclipse.org/egit/updates/
+
+http://first.wpi.edu/FRC/roborio/release/eclipse/
+
