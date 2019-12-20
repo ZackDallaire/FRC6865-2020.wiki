@@ -31,3 +31,4 @@ https://download.eclipse.org/egit/updates/
 
 http://first.wpi.edu/FRC/roborio/release/eclipse/
 
+https://download.eclipse.org/windowbuilder/latest/
